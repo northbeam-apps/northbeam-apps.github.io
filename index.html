@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- The root of https://northbeam-apps.github.io: the short address of the PFinance
+     dashboard. Published by .github/workflows/deploy-web.yml. On a phone it opens
+     PFinance/, which leads to the page about the iPhone app. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PFinance</title>
+  <link rel="icon" type="image/png" href="PFinance/favicon.png">
+  <style>html { background: #0b0d18; color-scheme: dark; } a { color: #22aef5; font: 16px system-ui, sans-serif; }</style>
+  <script>
+    (function () {
+      var ipad = /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+      var phone = ipad || /iPhone|iPad|iPod|Android/.test(navigator.userAgent);
+      location.replace((phone ? 'PFinance/' : 'PFinance/dashboard/') + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <noscript><a href="PFinance/dashboard/">PFinance</a></noscript>
+</body>
+</html>

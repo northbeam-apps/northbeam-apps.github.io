@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PFinance для iPhone</title>
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../icons/Icon-192.png">
+  <meta name="theme-color" content="#111318">
+  <style>
+    @font-face { font-family: Manrope; src: url(../assets/assets/fonts/Manrope-400.ttf); font-weight: 400; }
+    @font-face { font-family: Manrope; src: url(../assets/assets/fonts/Manrope-700.ttf); font-weight: 700; }
+    :root { --bg: #111318; --panel: #1B1E25; --text: #F1F2F5; --muted: #9AA0AE; --line: rgba(255,255,255,.12); --accent: #22B8F0; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #F1F2F6; --panel: #FFFFFF; --text: #1A1D29; --muted: #5B6270; --line: rgba(0,0,0,.16); --accent: #0B8FC4; }
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 560px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 18px 48px; }
+    .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin-bottom: 28px; }
+    .langs button { font: inherit; font-size: 13px; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+    .langs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .icon { display: block; width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 18px; }
+    h1 { font-size: 26px; line-height: 1.25; margin: 0 0 12px; text-align: center; }
+    .lead { color: var(--muted); text-align: center; margin: 0 0 22px; }
+    section { background: var(--panel); border-radius: 18px; padding: 16px 20px; margin: 0 0 14px; }
+    section p { margin: 0 0 12px; }
+    section p:last-child { margin-bottom: 0; }
+    .btn { display: block; text-align: center; text-decoration: none; font-weight: 700; color: #fff; border-radius: 999px; padding: 12px 18px;
+           background: linear-gradient(90deg, #12C6E8, #7B5CF0); }
+    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: 14px; margin-top: 22px; }
+    .links a { color: var(--accent); white-space: nowrap; }
+    [data-lang] { display: none; }
+    [data-lang].on { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="langs"><button data-pick="uk">UA</button><button data-pick="en">EN</button><button data-pick="de">DE</button><button data-pick="pl">PL</button><button data-pick="es">ES</button><button data-pick="fr">FR</button><button data-pick="it">IT</button></div>
+  <img class="icon" src="../icons/Icon-192.png" alt="">
+
+  <div data-lang="uk">
+    <h1>PFinance тепер на iPhone</h1>
+    <p class="lead">Веб-версія тимчасово закрита. Облік ведеться в застосунку для iPhone.</p>
+    <section>
+      <p>Поки застосунок проходить тестування, встановити його можна через TestFlight від Apple.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Встановити через TestFlight</a>
+    </section>
+    <section>
+      <p>Якщо ти вже вів облік на цьому сайті й увімкнув синхронізацію, увійди тим самим акаунтом у застосунку («Більше → Синхронізація»), і всі записи з’являться там.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Дашборд для компʼютера</a><a href="../support/?lang=uk">Підтримка</a><a href="../privacy/?lang=uk">Конфіденційність</a></p>
+  </div>
+
+  <div data-lang="en">
+    <h1>PFinance is now on iPhone</h1>
+    <p class="lead">The web version is closed for now. Records are kept in the iPhone app.</p>
+    <section>
+      <p>While the app is being tested, you can install it through Apple’s TestFlight.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Install with TestFlight</a>
+    </section>
+    <section>
+      <p>If you already kept records on this site and turned on sync, sign in with the same account in the app (“More → Sync”) and all your records appear there.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Dashboard for computers</a><a href="../support/?lang=en">Support</a><a href="../privacy/?lang=en">Privacy</a></p>
+  </div>
+
+  <div data-lang="de">
+    <h1>PFinance gibt es jetzt fürs iPhone</h1>
+    <p class="lead">Die Web-Version ist vorübergehend geschlossen. Gebucht wird in der iPhone-App.</p>
+    <section>
+      <p>Solange die App getestet wird, kannst du sie über TestFlight von Apple installieren.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Mit TestFlight installieren</a>
+    </section>
+    <section>
+      <p>Hast du schon auf dieser Seite gebucht und die Synchronisierung eingeschaltet, melde dich in der App mit demselben Konto an („Mehr → Synchronisierung“), dann erscheinen dort alle Buchungen.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Dashboard für den Computer</a><a href="../support/?lang=de">Support</a><a href="../privacy/?lang=de">Datenschutz</a></p>
+  </div>
+
+  <div data-lang="pl">
+    <h1>PFinance jest teraz na iPhone’a</h1>
+    <p class="lead">Wersja internetowa jest tymczasowo zamknięta. Zapisy prowadzi się w aplikacji na iPhone’a.</p>
+    <section>
+      <p>Dopóki aplikacja jest testowana, możesz ją zainstalować przez TestFlight od Apple.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Zainstaluj przez TestFlight</a>
+    </section>
+    <section>
+      <p>Jeśli prowadziłeś już zapisy na tej stronie i włączyłeś synchronizację, zaloguj się tym samym kontem w aplikacji („Więcej → Synchronizacja”), a wszystkie zapisy się tam pojawią.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Pulpit na komputer</a><a href="../support/?lang=pl">Pomoc</a><a href="../privacy/?lang=pl">Prywatność</a></p>
+  </div>
+
+  <div data-lang="es">
+    <h1>PFinance ya está en iPhone</h1>
+    <p class="lead">La versión web está cerrada por ahora. Los registros se llevan en la app para iPhone.</p>
+    <section>
+      <p>Mientras la app está en pruebas, puedes instalarla con TestFlight de Apple.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Instalar con TestFlight</a>
+    </section>
+    <section>
+      <p>Si ya llevabas registros en este sitio y activaste la sincronización, inicia sesión con la misma cuenta en la app («Más → Sincronización») y todos tus registros aparecerán allí.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Panel para ordenador</a><a href="../support/?lang=es">Soporte</a><a href="../privacy/?lang=es">Privacidad</a></p>
+  </div>
+
+  <div data-lang="fr">
+    <h1>PFinance est maintenant sur iPhone</h1>
+    <p class="lead">La version web est fermée pour le moment. Les opérations se tiennent dans l’application iPhone.</p>
+    <section>
+      <p>Pendant que l’application est en test, tu peux l’installer avec TestFlight d’Apple.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Installer avec TestFlight</a>
+    </section>
+    <section>
+      <p>Si tu tenais déjà tes opérations sur ce site et que tu as activé la synchronisation, connecte-toi avec le même compte dans l’application (« Plus → Synchronisation ») et toutes tes opérations y apparaîtront.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Tableau de bord pour ordinateur</a><a href="../support/?lang=fr">Assistance</a><a href="../privacy/?lang=fr">Confidentialité</a></p>
+  </div>
+
+  <div data-lang="it">
+    <h1>PFinance ora è su iPhone</h1>
+    <p class="lead">La versione web è chiusa per ora. I movimenti si registrano nell’app per iPhone.</p>
+    <section>
+      <p>Finché l’app è in prova, puoi installarla con TestFlight di Apple.</p>
+      <a class="btn" href="https://testflight.apple.com/join/8vbPWhcW">Installa con TestFlight</a>
+    </section>
+    <section>
+      <p>Se tenevi già i movimenti su questo sito e hai attivato la sincronizzazione, accedi con lo stesso account nell’app («Altro → Sincronizzazione») e tutti i movimenti compariranno lì.</p>
+    </section>
+    <p class="links"><a href="../dashboard/">Dashboard per computer</a><a href="../support/?lang=it">Assistenza</a><a href="../privacy/?lang=it">Privacy</a></p>
+  </div>
+</main>
+<script>
+  // The language: ?lang=…, else the one chosen in the web app, else the browser's, else English.
+  const params = new URLSearchParams(location.search);
+  let saved = '';
+  try { saved = localStorage.getItem('pf_lang') || ''; } catch (e) { }
+  const wanted = (params.get('lang') || saved || navigator.language || 'en').slice(0, 2);
+  function show(lang) {
+    document.documentElement.lang = lang;
+    for (const el of document.querySelectorAll('[data-lang]')) el.classList.toggle('on', el.dataset.lang === lang);
+    for (const b of document.querySelectorAll('[data-pick]')) b.classList.toggle('on', b.dataset.pick === lang);
+    const h = document.querySelector('[data-lang="' + lang + '"] h1');
+    if (h) document.title = h.textContent;
+  }
+  for (const b of document.querySelectorAll('[data-pick]')) b.onclick = () => show(b.dataset.pick);
+  const known = ['uk','en','de','pl','es','fr','it'];
+  show(known.includes(wanted) ? wanted : wanted === 'ru' ? 'uk' : 'en');
+</script>
+</body>
+</html>
